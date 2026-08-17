@@ -2,7 +2,7 @@
 
 Building developer tools that help engineering teams ship AI systems with confidence.
 
-Founder of **[Vouqis Verify](https://vouqis.tech)**, an open-source AI Change Verification platform that helps engineering teams review AI-related pull requests before deployment.
+AI engineer. LLM tooling, CI, and backend APIs. Python, FastAPI, Docker.
 
 Final-year B.Tech student in Artificial Intelligence & Machine Learning.
 
