@@ -1,195 +1,91 @@
-# Hi, I'm Sasi Sundar 👋
+## Sasi Sundar
 
-Building developer tools that help engineering teams ship AI systems with confidence.
+I build developer tooling for AI systems and write about what breaks.
 
-AI engineer. LLM tooling, CI, and backend APIs. Python, FastAPI, Docker.
-
-Final-year B.Tech student in Artificial Intelligence & Machine Learning.
-
-🌐 https://vouqis.tech  
-💼 https://www.linkedin.com/in/sasi-sundar  
-🌍 https://www.sasisundar.me  
-📧 sasisundhar2211@gmail.com
+Final-year B.Tech in Artificial Intelligence & Machine Learning, graduating 2027.
+Everything below links to source. If a number here cannot be reproduced by cloning the
+repo, it does not belong here.
 
 ---
 
-# What I'm Building
+### Building
 
-## Vouqis Verify
+**[Vouqis Verify](https://github.com/Sasisundar2211/VouqisVerify)** — CI tooling for AI-generated code
 
-Engineering teams frequently change:
+A Python CLI on PyPI and a composite GitHub Action. Detects changes on configured AI
+paths using a git diff, runs the evaluation command the repository already has, and
+posts a structured review report to the pull request.
 
-- prompts
-- models
-- retrieval pipelines
-- AI agents
-- tool integrations
-- MCP servers
+`87 tests across 9 modules` · `versions 0.1.1 and 0.1.2 on PyPI` · `MIT` · `no users yet`
 
-Passing automated evaluations does not necessarily mean an AI change is ready to deploy.
+```bash
+pip install vouqis-verify
+vouqis init && vouqis verify
+```
 
-Vouqis Verify helps engineering teams review AI-related pull requests by generating deployment evidence directly inside GitHub.
+**[ProcureGuard](https://github.com/Sasisundar2211/Autonomous-Procurement-AI-System)** — vendor drift detection service
 
-Current public implementation includes:
+FastAPI service that detects procurement price drift and explains its findings.
+Seven handlers, including async detection dispatch with task-status polling. Gemini
+1.5 Flash for detection reasoning, the OpenAI API for the explanations a human reads.
 
-- GitHub App
-- GitHub Action
-- Public CLI
-- AI change detection
-- Deployment risk classification
-- Review Package generation
-- Pull request recommendations
-- Automated test suite
+`7 API handlers` · `2-stage Docker build` · `Pydantic contracts` · `pytest` · `MIT`
 
-🔗 Repository:
-https://github.com/Sasisundar2211/Vouqis-Verify
+> The task store is in-memory. A restart loses in-flight work, and a second replica
+> breaks status polling. Fine for one instance, not a queue.
 
----
+**[NYC Energy Star Predictor](https://github.com/Sasisundar2211/ml-project_implementation)** — regression with interpretability
 
-# Engineering Interests
+Five model families compared under 5-fold cross-validation, the winner tuned over a
+40-trial randomised search, then interpreted with LIME and a depth-3 surrogate tree.
 
-I'm interested in building infrastructure and developer tooling for modern AI systems.
+`9,535 records` · `43 features` · `holdout MAE 8.6064` · `R² 0.824`
 
-Current focus:
-
-- AI Engineering
-- AI Developer Tools
-- AI Change Verification
-- AI Agents
-- Model Context Protocol (MCP)
-- GitHub Automation
-- Developer Experience
-- Reliability Engineering
+The interpretability layer found a duplicate one-hot column caused by a trailing space
+in the borough field. Cross-validation never noticed. That bug is the reason I now treat
+interpretability as a debugging tool rather than a reporting requirement.
 
 ---
 
-# Selected Projects
+### Currently
 
-| Project | Description |
-|---------|-------------|
-| **Vouqis Verify** | AI Change Verification for GitHub pull requests |
-| **Autonomous Procurement AI** | Multi-agent procurement workflow |
-| **Multi-Tool Agent** | Agent orchestration experiments |
-| **n8n Workflows** | Workflow automation |
+- Making the Vouqis Verify evidence report useful rather than merely present
+- Re-running the energy pipeline with the whitespace fault fixed and the baseline stored
+- Learning evaluation design for non-deterministic systems, and MLOps fundamentals
 
 ---
 
-# Technical Stack
+### Stack
 
-## Languages
+**Python** · FastAPI · Pydantic · pytest · scikit-learn · pandas · Typer · LIME
+**TypeScript** · Next.js · Tailwind · Supabase
+**Infrastructure** · Docker · GitHub Actions · PyPI · Vercel
+**Models** · Gemini 1.5 Flash · OpenAI API
 
-- Python
-- TypeScript
-- JavaScript
-- SQL
-
-## Frameworks
-
-- FastAPI
-- Node.js
-- Next.js
-
-## AI
-
-- Large Language Models
-- AI Agents
-- MCP
-- LangChain
-- Google ADK
-- Retrieval-Augmented Generation (RAG)
-
-## Developer Infrastructure
-
-- GitHub Apps
-- GitHub Actions
-- REST APIs
-- Supabase
-- Vercel
+Learning, not yet in a repo I would point at: PyTorch, SQL, distributed systems.
 
 ---
 
-# Experience
+### Writing
 
-## Founder — Vouqis
+I publish roughly one piece a fortnight, usually about a bug I did not expect or a
+decision with a real trade-off.
 
-Building **Vouqis Verify**, an AI Change Verification platform.
+- The shallow clone that made my CI tool pass when it could not run
+- The interpretability layer that found the bug my metrics hid
+- The GitHub App I claimed to have shipped, and had not
 
-Current engineering work includes:
-
-- GitHub App development
-- GitHub Action development
-- CLI development
-- AI change detection
-- Deployment evidence generation
-- Pull request recommendations
-- Evaluation workflow integration
-- Developer tooling
+[sasisundar.me](https://www.sasisundar.me) · [RSS](https://www.sasisundar.me/rss.xml)
 
 ---
 
-## AI / ML Intern — BITS Pilani Hyderabad
+### Elsewhere
 
-Worked on production ML pipelines, regression and classification models, and academic research.
+[LinkedIn](https://www.linkedin.com/in/sasi-sundar) · [sasisundar.me](https://www.sasisundar.me) · sasisundhar2211@gmail.com
 
----
-
-## AI Intern — TechSaksham (Microsoft × SAP × AICTE)
-
-Developed an AI solution as part of the national TechSaksham program.
+Open to AI Engineer, Applied AI Engineer, ML Engineer and Developer Tools Engineer
+roles for 2027. Based in India, UTC+5:30.
 
 ---
 
-## Research Intern — BITS Pilani
-
-Worked on machine learning models for IoT data streams and contributed to research.
-
----
-
-# Education
-
-**B.Tech**
-Artificial Intelligence & Machine Learning
-
-Potti Sreeramulu Engineering College
-
-2023–2027
-
----
-
-# Engineering Principles
-
-- Evidence over opinions
-- Reliability over features
-- Build in public
-- No silent failures
-- Work is done when verified
-- Customer pain before founder excitement
-
----
-
-# Currently Exploring
-
-- AI Infrastructure
-- AI Evaluation
-- AI Agents
-- MCP Ecosystem
-- Developer Tooling
-- GitHub Developer Platform
-
----
-
-# Open To
-
-- AI Engineer
-- Applied AI Engineer
-- AI Infrastructure Engineer
-- Forward Deployed Engineer
-- Software Engineer (AI)
-
-Remote • Hybrid • On-site
-
----
-
-> Intelligence gets attention.
->
-> Reliability earns trust.
+*Every claim here links to the code.*
