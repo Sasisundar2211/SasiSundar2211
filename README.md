@@ -1,90 +1,76 @@
-## Sasi Sundar
+## Bobbili Somanadh Vasudevara Sasi Sundar
 
-I build developer tooling for AI systems and write about what breaks.
+Final-year B.Tech AI & ML student (Class of 2027) at Potti Sriramulu Chalavadi Mallikarjuna Rao College of Engineering and Technology, based in Visakhapatnam, India.
 
-Final-year B.Tech in Artificial Intelligence & Machine Learning, graduating 2027.
-Everything below links to source. If a number here cannot be reproduced by cloning the
-repo, it does not belong here.
+I live in the command line and command AI coding agents to ship full-stack web platforms and business automations.
 
----
+> **"The human makes the architectural and business decisions; AI handles the execution."**
 
-### Building
-
-**[Vouqis Verify](https://github.com/Sasisundar2211/VouqisVerify)** — CI tooling for AI-generated code
-
-A Python CLI on PyPI and a composite GitHub Action. Detects changes on configured AI
-paths using a git diff, runs the evaluation command the repository already has, and
-posts a structured review report to the pull request.
-
-`87 tests across 9 modules` · `versions 0.1.1 and 0.1.2 on PyPI` · `MIT` · `no users yet`
-
-```bash
-pip install vouqis-verify
-vouqis init && vouqis verify
-```
-
-**[ProcureGuard](https://github.com/Sasisundar2211/Autonomous-Procurement-AI-System)** — vendor drift detection service
-
-FastAPI service that detects procurement price drift and explains its findings.
-Seven handlers, including async detection dispatch with task-status polling. Gemini
-1.5 Flash for detection reasoning, the OpenAI API for the explanations a human reads.
-
-`7 API handlers` · `2-stage Docker build` · `Pydantic contracts` · `pytest` · `MIT`
-
-> The task store is in-memory. A restart loses in-flight work, and a second replica
-> breaks status polling. Fine for one instance, not a queue.
-
-**[NYC Energy Star Predictor](https://github.com/Sasisundar2211/ml-project_implementation)** — regression with interpretability
-
-Five model families compared under 5-fold cross-validation, the winner tuned over a
-40-trial randomised search, then interpreted with LIME and a depth-3 surrogate tree.
-
-`9,535 records` · `43 features` · `holdout MAE 8.6064` · `R² 0.824`
-
-The interpretability layer found a duplicate one-hot column caused by a trailing space
-in the borough field. Cross-validation never noticed. That bug is the reason I now treat
-interpretability as a debugging tool rather than a reporting requirement.
+Everything below links to real code and honest progress logs. If a metric cannot be verified from source or terminal runs, it does not belong here.
 
 ---
 
-### Currently
+### Active Builds & Repositories
 
-- Making the Vouqis Verify evidence report useful rather than merely present
-- Re-running the energy pipeline with the whitespace fault fixed and the baseline stored
-- Learning evaluation design for non-deterministic systems, and MLOps fundamentals
+**[Finance PSU Guide](https://github.com/Sasisundar2211/finance_psu_guide)**: Commercial exam-prep portal (`Client build · In development, 65 to 70% complete`)
+
+Solo ₹30,000 client platform built with Next.js (App Router), Supabase, and Razorpay webhooks. Features an HTML5 Canvas view-only PDF reader (`pdfjs-dist`) with dynamic diagonal user watermarks, timed MCQ mock tests, and idempotent payment provisioning.
+
+`Next.js` · `Supabase` · `HTML5 Canvas DRM` · `Razorpay HMAC Webhooks` · `0 live paying users yet`
+
+**[ai-content-engine](https://github.com/Sasisundar2211/ai-content-engine)**: CLI intelligence and content automation pipeline (`Active`)
+
+Local-first research and publishing workflow combining `CLAUDE.md` persistent rules, modular `SKILL.md` playbooks, and deterministic Python linters for command-line technical writing.
+
+`Claude Code CLI` · `Markdown Skills` · `Python` · `GitHub Actions`
+
+**[Vouqis Verify](https://github.com/Sasisundar2211/VouqisVerify)**: Protocol-level MCP and AI diff verification CLI (`Open source · Paused · ₹0 build`)
+
+Built earlier at zero cost. Python CLI and composite GitHub Action that inspects pull-request diffs on configured AI paths and checks MCP JSON-RPC responses for silent failures. Set aside while working solo on client delivery and core fundamentals.
+
+`Python` · `GitHub Actions` · `JSON-RPC 2.0` · `MIT`
 
 ---
 
-### Stack
+### Currently (November - December 2026)
 
-**Python** · FastAPI · Pydantic · pytest · scikit-learn · pandas · Typer · LIME
-**TypeScript** · Next.js · Tailwind · Supabase
-**Infrastructure** · Docker · GitHub Actions · PyPI · Vercel
-**Models** · Gemini 1.5 Flash · OpenAI API
+- **Shipping Client Software:** Taking *Finance PSU Guide* from 70% to 100% completion and client handover.
+- **Launching CommandBuild (December 1, 2026):** Publishing uncut terminal screen recordings, `CLAUDE.md` configs, and 5-page Micro-SOP PDF guides on LinkedIn.
+- **Closing Coding Fundamentals:** Practicing independent Python and DSA without AI autocomplete alongside daily study in DevOps, Kubernetes, and multi-agent loops.
+- **Graduate Admissions Track:** Starting IELTS preparation in December 2026 ahead of a Fall 2027 Master's in the USA.
 
-Learning, not yet in a repo I would point at: PyTorch, SQL, distributed systems.
+---
+
+### Honest Stack & Workflow
+
+I do not write standalone Python backends from scratch without AI yet. I dictate specs at 250 WPM using **Wispr Flow**, orchestrate **Claude Code CLI** and **Cursor** in the terminal, and verify every diff with `git`, local servers, and build checks.
+
+- **AI & Terminal Workflow:** Claude Code CLI (Pro), Cursor, Wispr Flow, GetMulti, OmniRoute, Ollama
+- **Web & Data:** Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL, HTML5 Canvas (`pdfjs-dist`), Razorpay APIs
+- **Automation & Ops:** n8n, Make, Git, GitHub Actions, Docker
+- **Actively Studying:** Python, Data Structures & Algorithms (DSA), DevOps, Kubernetes, MCP & Agent Loop Engineering
 
 ---
 
 ### Writing
 
-I publish roughly one piece a fortnight, usually about a bug I did not expect or a
-decision with a real trade-off.
+I document real bugs, webhook edge cases, and terminal workflows on [sasisundar.vercel.app](https://sasisundar.vercel.app/writing):
 
-- The shallow clone that made my CI tool pass when it could not run
-- The interpretability layer that found the bug my metrics hid
-- The GitHub App I claimed to have shipped, and had not
-
-[sasisundar.me](https://www.sasisundar.me) · [RSS](https://www.sasisundar.me/rss.xml)
+- [The Checkout Was Only Half the Build](https://sasisundar.vercel.app/writing/the-checkout-was-only-half-the-build)
+- [Before I Tune the Agent, I Fix the Intake](https://sasisundar.vercel.app/writing/before-i-tune-the-agent-i-fix-the-intake)
+- [HTTP 200 Does Not Mean Your AI Agent Worked](https://sasisundar.vercel.app/writing/http-200-is-not-success-for-mcp)
+- [Your Bloated System Prompts Are Silently Breaking Agent Compliance](https://sasisundar.vercel.app/writing/bloated-system-prompts-break-agent-compliance)
 
 ---
 
-### Elsewhere
+### Connect & Roles
 
-[LinkedIn](https://www.linkedin.com/in/sasi-sundar) · [sasisundar.me](https://www.sasisundar.me) · sasisundhar2211@gmail.com
+- **Blog & Portfolio:** [sasisundar.vercel.app](https://sasisundar.vercel.app)
+- **LinkedIn:** [linkedin.com/in/sasi-sundar](https://www.linkedin.com/in/sasi-sundar)
+- **X (Twitter):** [x.com/sasisundardev](https://x.com/sasisundardev)
+- **Email:** `sasisundhar2211@gmail.com`
 
-Open to AI Engineer, Applied AI Engineer, ML Engineer and Developer Tools Engineer
-roles for 2027. Based in India, UTC+5:30.
+Open to **Applied AI Engineer**, **Forward Deployed Engineer**, **Solutions Architect**, and **Software Engineer** roles (Class of 2027), as well as custom web platform and automation builds. Based in Visakhapatnam, India (`UTC+5:30`).
 
 ---
 
