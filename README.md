@@ -32,7 +32,7 @@ Python CLI and composite GitHub Action built at $0 infrastructure cost to inspec
 
 **ai-content-engine** (`Private Repo · Early-Stage`)
 
-Local-first CLI research and drafting workflow combining persistent `CLAUDE.md` rulebooks, modular `SKILL.md` playbooks, and deterministic Python linters to power technical writing under **CommandBuild**.
+Local-first CLI research and drafting workflow combining persistent `CLAUDE.md` rulebooks, modular `SKILL.md` playbooks, and deterministic Python linters for technical writing.
 
 `Claude Code CLI` · `Markdown Skills` · `Python`
 
@@ -40,8 +40,8 @@ Local-first CLI research and drafting workflow combining persistent `CLAUDE.md` 
 
 ### Currently (December 2026)
 
-- **Applied AI & Engineering Sprint:** Applying for Global Remote and on-site internships or early-stage roles at funded AI startups and engineering teams.
-- **CommandBuild (LinkedIn & X):** Publishing terminal AI workflows, agent teardowns, and build logs on [LinkedIn](https://www.linkedin.com/in/sasi-sundar) and [X](https://x.com/sasisundardev).
+- **Applied AI & Engineering Sprint:** Applying for Global Remote and on-site internships or entry-level roles at funded AI startups and engineering teams.
+- **Technical Writing (LinkedIn & X):** Sharing engineering breakdowns, agent memory architectures, and build logs on [LinkedIn](https://www.linkedin.com/in/sasi-sundar) and [X](https://x.com/sasisundardev).
 - **SMB Workflow Prototyping:** Testing WhatsApp automation pipelines and custom web stacks for clinics and local service businesses using Claude, n8n, and Make.
 - **Multi-Agent & Systems Study:** Deepening hands-on work in stateful multi-agent orchestration, local inference, and backend verification.
 
@@ -64,11 +64,12 @@ I dictate architecture and edge cases using **Wispr Flow**, build across **Claud
 - **AI/ML Intern**, Council for Skills and Competencies - CSC India (May 2026 - Jul 2026): Completed industry AI/ML training and hands-on technical assignments.
 - **Research & Recognition:** Published IoT Security paper at **ICRICT-2024** (Jan 2024); Lab Champion (L1), GDG Cloud Kochi Code Vipassana Season 11; 10th Place (Certificate of Merit), GDG Vignan GenAI Hackathon 2K25; Anthropic AI Fluency (2026); Outscale AI Builders Program (2026).
 
+---
+
 ### Writing
 
 I document real webhook edge cases, agent memory architectures, and terminal workflows on [sasisundar.vercel.app/writing](https://sasisundar.vercel.app/writing):
 
-- [6 Conversion and Honesty Leaks I Fixed Before Launching CommandBuild](https://sasisundar.vercel.app/writing/fixing-my-portfolio-before-launching-commandbuild)
 - [The Checkout Was Only Half the Build](https://sasisundar.vercel.app/writing/the-checkout-was-only-half-the-build)
 - [Your Bloated System Prompts Are Silently Breaking Agent Compliance](https://sasisundar.vercel.app/writing/bloated-system-prompts-break-agent-compliance)
 - [HTTP 200 Does Not Mean Your AI Agent Worked](https://sasisundar.vercel.app/writing/http-200-is-not-success-for-mcp)
