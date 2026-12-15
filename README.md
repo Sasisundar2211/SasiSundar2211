@@ -1,87 +1,42 @@
-## Bobbili Somanadh Vasudevara Sasi Sundar
+## B. S. V. Sasi Sundar
 
-Final-year B.Tech AI & ML student (Class of 2027, 8.14 CGPA) at Potti Sriramulu Chalavadi Mallikarjuna Rao College of Engineering and Technology (PSCMR), based in Visakhapatnam, India (`UTC+5:30`).
+Final-year B.Tech AI & ML student (Class of 2027, 8.14 CGPA) in Visakhapatnam, India.
 
-I build production web platforms, AI agent workflows, and business automations from the command line.
+I build production web platforms, stateful AI agents, and backend APIs from the command line.
 
-> **"Humans own the system architecture and edge cases; AI coding agents handle execution speed."**
+> **Humans own system architecture and edge cases. AI agents handle execution speed.**
 
-Everything below links to real code, live deployments, and verifiable terminal runs.
-
----
-
-### Shipped & Open-Source Work
-
-**[Finance PSU Guide](https://financepsuguide.com)** (`Live Commercial Client Build · Next.js & Supabase`)
-
-Solo commercial exam-prep platform built and launched end-to-end. Engineered an HMAC SHA-256 verified Razorpay webhook pipeline with idempotent PostgreSQL state locks that cut student onboarding from 48 hours manually to 1.8 seconds across 120 test checkout runs, paired with an authenticated HTML5 Canvas view-only PDF reader (`pdfjs-dist`) stamping dynamic diagonal user watermarks across every page.
-
-`Next.js` · `TypeScript` · `Supabase` · `PostgreSQL` · `HTML5 Canvas DRM` · `Razorpay Webhooks`
-
-**[Memory-Enabled Conversation Agent](https://github.com/Sasisundar2211/memory-enabled-conversation-agent)** (`Open Source · LangGraph & HITL`)
-
-LangGraph implementation and illustrated technical walkthrough demonstrating two-layer agent memory (`InMemorySaver` thread-level checkpoints + `InMemoryStore` cross-thread JSON namespaces) and Human-in-the-Loop (HITL) interrupt gates (`accept`, `edit`, `response`, `ignore`) wired to an additive-only memory-manager LLM.
-
-`Python` · `LangGraph` · `LangChain` · `Pydantic` · `AI Agents`
-
-**[Vouqis Verify](https://github.com/Sasisundar2211/VouqisVerify)** (`Open Source · Apr 2026 - Jul 2026 · Sunset · $0 Build`)
-
-Python CLI and composite GitHub Action built at $0 infrastructure cost to inspect pull-request diffs on configured AI paths and validate MCP JSON-RPC 2.0 responses, backed by 87 unit tests across 9 modules. Tested with users over 4 months (~80% critical feedback, zero sustained retention) and sunset to focus on commercial client delivery and applied AI roles.
-
-`Python` · `GitHub Actions` · `JSON-RPC 2.0` · `pytest` · `MIT`
-
-**ai-content-engine** (`Private Repo · Early-Stage`)
-
-Local-first CLI research and drafting workflow combining persistent `CLAUDE.md` rulebooks, modular `SKILL.md` playbooks, and deterministic Python linters for technical writing.
-
-`Claude Code CLI` · `Markdown Skills` · `Python`
+Everything below links to live deployments, source repositories, or reproducible tests.
 
 ---
 
-### Currently (December 2026)
+### Shipped & Public Work
 
-- **Applied AI & Engineering Sprint:** Applying for Global Remote and on-site internships or entry-level roles at funded AI startups and engineering teams.
-- **Technical Writing (LinkedIn & X):** Sharing engineering breakdowns, agent memory architectures, and build logs on [LinkedIn](https://www.linkedin.com/in/sasi-sundar) and [X](https://x.com/sasisundardev).
-- **SMB Workflow Prototyping:** Testing WhatsApp automation pipelines and custom web stacks for clinics and local service businesses using Claude, n8n, and Make.
-- **Multi-Agent & Systems Study:** Deepening hands-on work in stateful multi-agent orchestration, local inference, and backend verification.
+- **[Finance PSU Guide](https://financepsuguide.com)** (`Live Client Build · Jul 2026 - Dec 2026`)
+  Solo commercial exam-prep web platform built and handed over in Next.js (App Router), TypeScript, Supabase, and PostgreSQL (4 to 5 live users). Engineered HMAC SHA-256 Razorpay webhooks with idempotent PostgreSQL state locks (48 hours manual -> 1.8 seconds automated across 120 test checkout runs) and an authenticated HTML5 Canvas view-only PDF reader (`pdfjs-dist`) with dynamic diagonal user watermarks.
 
----
+- **[Memory-Enabled Conversation Agent](https://github.com/Sasisundar2211/memory-enabled-conversation-agent)** (`Open Source · LangGraph + HITL`)
+  LangGraph `StateGraph` implementation and illustrated walkthrough (`code.ipynb`) demonstrating two-layer memory (`InMemorySaver` thread checkpoints + `InMemoryStore` cross-thread JSON namespaces), Pydantic structured triage routing, and Human-in-the-Loop interrupt gates.
 
-### Stack & Daily Workflow
+- **[Vouqis Verify](https://github.com/Sasisundar2211/VouqisVerify)** (`Sunset · Apr 2026 - Jul 2026 · $0 Build`)
+  Open-source Python CLI (PyPI v0.1.1, v0.1.2) and composite GitHub Action inspecting AI pull-request diffs and validating MCP JSON-RPC 2.0 responses across 87 `pytest` unit tests in 9 modules. Tested with users over 4 months (~80% critical feedback, zero retention) and sunset.
 
-I dictate architecture and edge cases using **Wispr Flow**, build across **Claude Code**, **Cursor**, **GitHub Copilot CLI**, **Gemini CLI**, and local **Ollama / OmniRoute** setups, and validate every change locally against PostgreSQL, Docker, k6, and `git diff` checks before shipping.
-
-- **AI Agents & CLI:** Claude Code, Cursor, GitHub Copilot CLI, Gemini CLI, LangGraph, MCP, Ollama, OmniRoute, Wispr Flow
-- **Languages & Web:** Python, TypeScript, JavaScript, SQL, Next.js (App Router), React, FastAPI, Flask, HTML5 Canvas, Tailwind CSS
-- **Data, Automation & Ops:** Supabase, PostgreSQL, REST APIs, n8n, Make, Docker, Git, GitHub Actions, k6, pytest, scikit-learn
+- **[NYC Energy Star Predictor](https://github.com/Sasisundar2211/ml-project_implementation)** (`Open Source · ML Interpretability`)
+  Regression pipeline comparing 5 model families under 5-fold cross-validation and 40-trial randomized search (9,535 records, 43 features, holdout MAE 8.6064, R^2 0.824). LIME and a depth-3 surrogate tree uncovered a duplicate one-hot column caused by trailing whitespace in the borough field.
 
 ---
 
 ### Experience, Research & Credentials
 
-- **AI/ML Intern**, BharatVersity (Held at BITS Pilani, Hyderabad Campus | Jun 2025 - Jul 2025): Built supervised learning pipelines and benchmarked classification ensembles in Python and scikit-learn.
-- **AI Intern**, Edunet Foundation - Microsoft & SAP TechSaksham via AICTE (Feb 2025 - Mar 2025): Built a 4-route Flask REST API for single and batch resume ranking using weighted TF-IDF similarity.
-- **AI/ML Intern**, Council for Skills and Competencies - CSC India (May 2026 - Jul 2026): Completed industry AI/ML training and hands-on technical assignments.
-- **Research & Recognition:** Published IoT Security paper at **ICRICT-2024** (Jan 2024); Lab Champion (L1), GDG Cloud Kochi Code Vipassana Season 11; 10th Place (Certificate of Merit), GDG Vignan GenAI Hackathon 2K25; Anthropic AI Fluency (2026); Outscale AI Builders Program (2026).
-
----
-
-### Writing
-
-I document real webhook edge cases, agent memory architectures, and terminal workflows on [sasisundar.vercel.app/writing](https://sasisundar.vercel.app/writing):
-
-- [The Checkout Was Only Half the Build](https://sasisundar.vercel.app/writing/the-checkout-was-only-half-the-build)
-- [Your Bloated System Prompts Are Silently Breaking Agent Compliance](https://sasisundar.vercel.app/writing/bloated-system-prompts-break-agent-compliance)
-- [HTTP 200 Does Not Mean Your AI Agent Worked](https://sasisundar.vercel.app/writing/http-200-is-not-success-for-mcp)
+- **AI/ML Intern**, Council for Skills and Competencies - CSC India (`May 2026 - Jul 2026`): Industry AI/ML training and hands-on technical assignments.
+- **AI/ML Intern**, BharatVersity - Held at BITS Pilani, Hyderabad Campus (`Jun 2025 - Jul 2025`): Supervised learning pipelines and classification ensembles in Python and scikit-learn.
+- **AI Intern**, Edunet Foundation - Microsoft & SAP TechSaksham via AICTE (`Feb 2025 - Mar 2025`): Built a 4-route Flask REST API for single and batch resume ranking using weighted TF-IDF similarity.
+- **Research & Recognition:** Published IoT Security paper at **ICRICT-2024** (Jan 2024); Lab Champion (L1), GDG Cloud Kochi Code Vipassana Season 11; 10th Place (Certificate of Merit), GDG Vignan GenAI Hackathon 2K25; Anthropic AI Fluency (2026); Outscale AI Builders Program (2026); Google & Kaggle 5-Day AI Agents Intensive (2025).
 
 ---
 
 ### Connect
 
-- **Portfolio & Blog:** [sasisundar.vercel.app](https://sasisundar.vercel.app)
-- **Live Client Build:** [financepsuguide.com](https://financepsuguide.com)
-- **LinkedIn:** [linkedin.com/in/sasi-sundar](https://www.linkedin.com/in/sasi-sundar)
-- **X (Twitter):** [x.com/sasisundardev](https://x.com/sasisundardev)
-- **Email:** `sasisundhar2211@gmail.com`
+[Portfolio](https://sasisundar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sasi-sundar) · [X](https://x.com/sasisundardev) · `sasisundhar2211@gmail.com`
 
-Open to **Global Remote** and on-site internships or entry-level roles in **Applied AI**, **AI Automation**, **Forward Deployed Engineering**, and **Software Engineering** (Class of 2027), plus select SMB web and automation builds.
+Open to Applied AI, AI Engineer, Backend, and SWE roles (Class of 2027), plus select custom web portal builds. Based in India (`UTC+5:30`).
