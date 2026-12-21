@@ -1,31 +1,22 @@
-<div align="left">
+<img src="./assets/bsvs.svg" width="100%" alt="B. S. V. Sasi Sundar · AI &amp; Full-Stack Builder · BSVS · Spec → Build → Verify → Ship" />
 
-# B. S. V. Sasi Sundar
+**I build AI agents, test where they fail, and ship full-stack products for real users.**
 
-**Final-Year B.Tech AI & ML (Class of 2027, 8.14 CGPA) | Visakhapatnam, India (UTC+5:30)**
+[Portfolio](https://sasisundar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sasi-sundar) · [Email](mailto:sasisundhar2211@gmail.com)
 
-I build production web platforms, stateful AI agents, and backend APIs from the command line.
+## Selected projects
 
-> **Humans own the system architecture and edge cases; AI agents handle execution speed.**
+**[Cross-Modal Memory Orchestrator](https://github.com/Sasisundar2211/memory-enabled-conversation-agent)**  
+My Python agent remembers visual preferences across conversations. In [offline evaluations](https://github.com/Sasisundar2211/memory-enabled-conversation-agent#measured-benchmarks--tests), it recalled the right style in **5/5 cases** and kept personal details out of prompts in **5/5 privacy checks**.
 
-<p>
-  <a href="https://sasisundar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sasisundar.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sasi-sundar"><img src="https://img.shields.io/badge/LinkedIn-sasi--sundar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/sasisundardev"><img src="https://img.shields.io/badge/X-@sasisundardev-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:sasisundhar2211@gmail.com"><img src="https://img.shields.io/badge/Email-sasisundhar2211@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/2027_Roles-Open_(Global_Remote_%7C_India)-16A34A?style=flat-square" alt="Open to 2027 Roles" />
-</p>
+**[Finance PSU Guide](https://financepsuguide.com) · [Code](https://github.com/Sasisundar2211/finance_psu_guide)**  
+I built and handed over an exam-prep platform where students take timed mock exams and review their answers. I tested the checkout flow across **120 runs**.
 
-</div>
+**Reel-to-Brief**  
+This Next.js app turns short videos into structured creative briefs using Gemini. It passed **12/12 evaluation cases** and **19/19 automated tests**.
 
----
+## Work with me
 
-### How I Build (Terminal-First Execution Loop)
+I’m looking for paid **Applied AI, Forward Deployed Engineering, and software engineering roles** at startups hiring remotely from India. I also take on scoped **full-stack and AI automation projects**.
 
-```text
-+--------------------+     +-----------------------+     +------------------------+     +--------------------+
-|  1. ARCHITECT      | --> |  2. ORCHESTRATE       | --> |  3. VERIFY LOCALLY     | --> |  4. SHIP & MEASURE |
-|  System design,    |     |  Claude Code, Cursor, |     |  Git diff audits,      |     |  Live deployments, |
-|  schemas & edge    |     |  Copilot/Gemini CLI   |     |  pytest/eval suites,   |     |  latency/cost logs |
-|  cases (Wispr 250) |     |  & OpenCode           |     |  PostgreSQL state locks|     |  & exact baselines |
-+--------------------+     +-----------------------+     +------------------------+     +--------------------+
+[Email me](mailto:sasisundhar2211@gmail.com) with the role or project you have in mind.
