@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200">
+<title>BSVS · B. S. V. Sasi Sundar</title>
+<rect width="960" height="200" rx="14" fill="#0d1117"/>
+<path d="M40 70l16 12-16 12M62 103h19" fill="none" stroke="#81e6c5" stroke-width="6"/>
+<path fill="#ecf2f8" d="M95 45h9v9h-9zM105 45h9v9h-9zM115 45h9v9h-9zM125 45h9v9h-9zM95 55h9v9h-9zM135 55h9v9h-9zM95 65h9v9h-9zM135 65h9v9h-9zM95 75h9v9h-9zM105 75h9v9h-9zM115 75h9v9h-9zM125 75h9v9h-9zM95 85h9v9h-9zM135 85h9v9h-9zM95 95h9v9h-9zM135 95h9v9h-9zM95 105h9v9h-9zM105 105h9v9h-9zM115 105h9v9h-9zM125 105h9v9h-9zM168 45h9v9h-9zM178 45h9v9h-9zM188 45h9v9h-9zM198 45h9v9h-9zM158 55h9v9h-9zM158 65h9v9h-9zM168 75h9v9h-9zM178 75h9v9h-9zM188 75h9v9h-9zM198 85h9v9h-9zM198 95h9v9h-9zM158 105h9v9h-9zM168 105h9v9h-9zM178 105h9v9h-9zM188 105h9v9h-9zM221 45h9v9h-9zM261 45h9v9h-9zM221 55h9v9h-9zM261 55h9v9h-9zM221 65h9v9h-9zM261 65h9v9h-9zM221 75h9v9h-9zM261 75h9v9h-9zM221 85h9v9h-9zM261 85h9v9h-9zM231 95h9v9h-9zM251 95h9v9h-9zM241 105h9v9h-9zM294 45h9v9h-9zM304 45h9v9h-9zM314 45h9v9h-9zM324 45h9v9h-9zM284 55h9v9h-9zM284 65h9v9h-9zM294 75h9v9h-9zM304 75h9v9h-9zM314 75h9v9h-9zM324 85h9v9h-9zM324 95h9v9h-9zM284 105h9v9h-9zM294 105h9v9h-9zM304 105h9v9h-9zM314 105h9v9h-9z"/>
+<path stroke="#394552" d="M382 34v132"/>
+<g font-family="Consolas, Liberation Mono, monospace">
+<text x="33" y="155" font-size="19" fill="#81e6c5">Spec → Build → Verify → Ship</text>
+<text x="426" y="62" font-size="18" fill="#81e6c5">$ whoami</text>
+<text x="425" y="112" font-size="37" font-weight="bold" fill="#f0f6fc">B. S. V. Sasi Sundar</text>
+<text x="427" y="155" font-size="25" fill="#bdcad6">AI &amp; Full-Stack Builder</text>
+</g></svg>
