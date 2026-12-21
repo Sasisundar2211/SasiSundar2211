@@ -22,9 +22,9 @@ The offline suite covers **20 scenarios** using mocked providers. The agent reca
 
 **What happens if a payment notification arrives twice?**
 
-I built and handed over a client platform where students prepare for finance exams, take timed mock tests, and review explanations. The server verifies each Razorpay notification and records course access in a single PostgreSQL transaction. A repeat notification can’t grant the same access twice.
+I built and handed over a client exam-prep platform. Registered students read topic-wise question sets in a protected in-browser reader. The server verifies each Razorpay notification and records course access in a single PostgreSQL transaction. A repeat notification cannot grant the same access twice.
 
-I tested checkout across **120 runs**. The project also includes a decision log covering the trade-offs behind payments, content access, and deployment.
+Checkout and onboarding were tested across **120 runs**. The repo includes a decision log covering payments, content access, and deployment.
 
 [Live platform](https://financepsuguide.com) · [Source](https://github.com/Sasisundar2211/finance_psu_guide) · [Architecture decisions](https://github.com/Sasisundar2211/finance_psu_guide/blob/main/docs/DECISIONS.md)
 
@@ -32,7 +32,9 @@ I tested checkout across **120 runs**. The project also includes a decision log 
 
 **How do you turn a short video into a brief another app can use?**
 
-I built a Next.js app that uses Gemini to turn short videos into creative briefs. It returns structured JSON so the next step in a workflow can read individual fields without parsing free-form text.
+I built a Next.js app that turns short videos into creative briefs. It returns structured JSON so the next step in a workflow can read individual fields without parsing free-form text. Gemini mode is wired behind an API key. The public demo runs a labelled deterministic fallback.
+
+[Live demo](https://reel-brief.vercel.app)
 
 The app passed **12/12 evaluation cases** and **19/19 automated tests**.
 
