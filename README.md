@@ -2,21 +2,60 @@
 
 **I build AI agents, test where they fail, and ship full-stack products for real users.**
 
-[Portfolio](https://sasisundar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sasi-sundar) · [Email](mailto:sasisundhar2211@gmail.com)
+I'm **Sasi Sundar**, based in Visakhapatnam, India (IST). I work in Python and TypeScript, with a focus on agent memory, evaluation, and web applications. I’m open to **paid remote startup roles** and **scoped freelance projects**.
 
-## Selected projects
+[Portfolio](https://sasisundar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sasi-sundar) · [Email](mailto:sasisundhar2211@gmail.com) · [Work with me](#work-with-me)
 
-**[Cross-Modal Memory Orchestrator](https://github.com/Sasisundar2211/memory-enabled-conversation-agent)**  
-My Python agent remembers visual preferences across conversations. In [offline evaluations](https://github.com/Sasisundar2211/memory-enabled-conversation-agent#measured-benchmarks--tests), it recalled the right style in **5/5 cases** and kept personal details out of prompts in **5/5 privacy checks**.
+## Selected work
 
-**[Finance PSU Guide](https://financepsuguide.com) · [Code](https://github.com/Sasisundar2211/finance_psu_guide)**  
-I built and handed over an exam-prep platform where students take timed mock exams and review their answers. I tested the checkout flow across **120 runs**.
+### 01 / Cross-Modal Memory Orchestrator
 
-**Reel-to-Brief**  
-This Next.js app turns short videos into structured creative briefs using Gemini. It passed **12/12 evaluation cases** and **19/19 automated tests**.
+**What should an agent remember when you switch from chat to image generation?**
+
+If you tell the agent your name and mention that you like neon watercolors, a later request for a cat illustration should use the style and leave your name out. I built a Python memory store that separates identity, visual preferences, and constraints before composing a prompt.
+
+The offline suite covers **20 scenarios** using mocked providers. The agent recalled the right style in **5/5 visual recall cases**. All **5 privacy checks** passed, keeping the tested names, locations, and file identifiers out of prompts.
+
+[Source](https://github.com/Sasisundar2211/memory-enabled-conversation-agent) · [Evaluation cases](https://github.com/Sasisundar2211/memory-enabled-conversation-agent/blob/main/eval_memory.py) · [Results](https://github.com/Sasisundar2211/memory-enabled-conversation-agent#measured-benchmarks--tests)
+
+### 02 / Finance PSU Guide
+
+**What happens if a payment notification arrives twice?**
+
+I built and handed over a client platform where students prepare for finance exams, take timed mock tests, and review explanations. The server verifies each Razorpay notification and records course access in a single PostgreSQL transaction. A repeat notification can’t grant the same access twice.
+
+I tested checkout across **120 runs**. The project also includes a decision log covering the trade-offs behind payments, content access, and deployment.
+
+[Live platform](https://financepsuguide.com) · [Source](https://github.com/Sasisundar2211/finance_psu_guide) · [Architecture decisions](https://github.com/Sasisundar2211/finance_psu_guide/blob/main/docs/DECISIONS.md)
+
+### 03 / Reel-to-Brief
+
+**How do you turn a short video into a brief another app can use?**
+
+I built a Next.js app that uses Gemini to turn short videos into creative briefs. It returns structured JSON so the next step in a workflow can read individual fields without parsing free-form text.
+
+The app passed **12/12 evaluation cases** and **19/19 automated tests**.
+
+## How I build
+
+- **Spec** — I define what the user needs, what can go wrong, and which actions require human approval.
+- **Build** — I own the architecture and use coding agents to speed up implementation.
+- **Verify** — I review the diff, run tests, and turn failures into repeatable evaluation cases.
+- **Ship** — I check the live user flow and document how to maintain it after handover.
+
+## Tools I use
+
+| Area | Tools |
+| --- | --- |
+| AI agents and evaluation | Python, LangGraph, Gemini, Pydantic, pytest |
+| Web and APIs | TypeScript, React, Next.js, FastAPI |
+| Data and deployment | PostgreSQL, Supabase, Docker, GitHub Actions |
+| Workflow automation | n8n, Make |
 
 ## Work with me
 
-I’m looking for paid **Applied AI, Forward Deployed Engineering, and software engineering roles** at startups hiring remotely from India. I also take on scoped **full-stack and AI automation projects**.
+**For startup teams** — I’m looking for paid Applied AI, Forward Deployed Engineering, and software engineering roles at startups hiring remotely from India. I’m finishing my B.Tech in AI and Machine Learning at PSCMR in 2027.
 
-[Email me](mailto:sasisundhar2211@gmail.com) with the role or project you have in mind.
+**For clients** — I take on scoped full-stack and AI automation projects, including customer portals, API integrations, and workflows that need a human approval step.
+
+[Email me](mailto:sasisundhar2211@gmail.com) with the role or the workflow you want to improve. For project inquiries, a sample input and the result you want are a good starting point.
